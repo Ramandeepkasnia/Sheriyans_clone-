@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+
+<div style="height:90px;"></div>
+
+<section class="courses-page">
+  <div class="courses-container">
+
+    <h1 class="section-title">
+      Courses which do work <span>↓</span>
+    </h1>
+
+    <div class="course-grid">
+
+      {% for course in courses %}
+      <div class="course-card">
+
+        <div class="course-image">
+          <img src="{{ course.thumbnail.url }}" alt="{{ course.title }}">
+          {% if course.tag %}
+            <span class="badge">{{ course.tag }}</span>
+          {% endif %}
+        </div>
+
+        <div class="course-content">
+          <h2>{{ course.title }}</h2>
+
+          <div class="course-meta">
+            {% if course.is_live %}
+              <span class="live">LIVE BATCH</span>
+            {% endif %}
+            <span class="lang">{{ course.language }}</span>
+          </div>
+
+          <p class="discount-text">{{ course.discount_text }}</p>
+
+          <div class="price-row">
+            <span class="price">₹ {{ course.discounted_price }}</span>
+            <span class="old-price">₹ {{ course.original_price }}</span>
+          </div>
+
+          <a href="{% url 'course_detail' course.slug %}" class="view-btn">
+            View Details
+          </a>
+        </div>
+
+      </div>
+      {% empty %}
+        <p style="color:white;">No courses available</p>
+      {% endfor %}
+
+    </div>
+  </div>
+</section>
+
+{% endblock %}

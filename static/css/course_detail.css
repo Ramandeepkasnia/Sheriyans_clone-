@@ -1,0 +1,122 @@
+.course-detail {
+  padding: 6rem 8%;
+  background-color: #0e0e0e;
+  color: white;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* IMAGE */
+.course-image img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* CONTENT */
+.course-title {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.meta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.badge {
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background-color: #2a2a2a;
+  text-transform: uppercase;
+}
+
+.badge.live {
+  background-color: #e53935;
+}
+
+.badge.tag {
+  background-color: #24cfa6;
+  color: black;
+}
+
+.description {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #cfcfcf;
+  margin-bottom: 2.5rem;
+}
+
+/* PRICE */
+.price-box {
+  margin-bottom: 2.5rem;
+}
+
+.discount-text {
+  font-size: 0.9rem;
+  color: #9affdc;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.discounted {
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.original {
+  font-size: 1.2rem;
+  color: #888;
+  text-decoration: line-through;
+}
+
+/* BUTTONS */
+.actions {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.btn-primary {
+  background-color: #24cfa6;
+  color: black;
+  border: none;
+  padding: 0.8rem 2.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  border: 1px solid #24cfa6;
+  color: #24cfa6;
+  padding: 0.8rem 2.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .course-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .course-title {
+    font-size: 2.2rem;
+  }
+}
